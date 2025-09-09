@@ -1,0 +1,175 @@
+* {
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  background: #f7fbff;
+  font-family: Inria Sans, Arial, sans-serif;
+}
+
+a {
+  text-decoration: none;
+  text-transform: none;
+  color: #fff;
+}
+
+#inficode {
+  color: rgb(32, 32, 248);
+}
+
+/* Style Footer */
+
+footer {
+  width: 100%;
+  height: 250px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  /* margin-top: 50px; */
+  color: #fff;
+  background: #141518;
+}
+
+footer ul {
+  text-decoration: none;
+  list-style: none;
+}
+
+footer ul li {
+  margin: 5px auto;
+}
+
+footer ul li a {
+  color: #fff;
+  font-size: 0.9em;
+}
+
+#navigation {
+  width: 100%;
+  height: 80%;
+  display: flex;
+  flex-direction: row;
+  justify-content: space-around;
+}
+
+.tab-footer {
+  /* background: red; */
+  margin-top: 40px;
+  display: flex;
+  flex-direction: column;
+}
+
+.tab-footer h3 {
+  margin-bottom: 10px;
+}
+
+.tab-footer p {
+  font-size: 0.8em;
+}
+
+.tab-footer i {
+  font-size: 2em;
+}
+
+#redes {
+  display: flex;
+  justify-content: space-between;
+}
+
+#copy {
+  width: 100%;
+  height: 20%;
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  align-items: center;
+  border-top: 1px solid #fff;
+}
+
+#copy h4 {
+  font-size: 0.8em;
+}
+
+#abrirPerfil {
+  display: none;
+}
+
+@media (max-width: 850px) {
+
+  #abrirPerfil {
+    display: flex;
+  }
+
+  .menu {
+    width: 90%;
+    height: 1000%;
+    display: none;
+    position: absolute;
+    top: 0;
+    right: 0;
+    margin-top: 75px;
+    padding: 10px 10px;
+    cursor:pointer;
+    color: black;
+    background-color: #fcfcfc;
+    border-radius: 5px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    z-index: 10;
+    }
+
+  .menu li {
+    padding: 10px 20px;
+    text-align: left;
+  }
+
+  .menu li a {
+    display: block;
+    color: #000;
+  }
+
+  .menu li:hover {
+    background-color: #e0e5e7;
+  }
+
+  .perfil:active .menu {
+    display: block;
+  }
+
+  #FCA {
+    width: 20%;
+    margin-left: -10px;
+    text-align: center;
+  }
+  
+  footer {
+    height: 100%;
+    display: flex;
+    justify-content: center;
+  }
+
+  #navigation {
+    display: grid;
+    grid-template-columns: 1fr;
+  }
+
+  .tab-footer {
+    margin-left: 30px;
+  }
+
+  #redes {
+    justify-content: flex-start;
+  }
+
+  #redes i {
+    margin-right: 20px;
+  }
+
+  #copy {
+    margin-top: 20px;
+  }
+
+  #copy h4 {
+    margin-top: 20px;
+  }
+}

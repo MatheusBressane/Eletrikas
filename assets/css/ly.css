@@ -1,0 +1,360 @@
+* {
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  background: #f7fbff;
+  font-family: Inria Sans, Arial, sans-serif;
+}
+
+a {
+  text-decoration: none;
+  text-transform: none;
+}
+
+/* Style Header */
+
+header {
+  width: 100%;
+  height: 80px;
+  padding-left: 100px;
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: center;
+  color: #fff;
+  background: #000;
+  top: 0px;
+  position: fixed;
+  z-index: 1000;
+}
+
+header ul {
+  display: flex;
+  color: #fff;
+  list-style: none;
+  gap: 20px;
+}
+
+header ul li a {
+  color: #fff;
+}
+
+header ul li a:hover {
+  color: #29c236;
+}
+
+#links {
+  margin-right: 150px;
+}
+
+#FalarComAtendente {
+  color: #fff;
+  padding: 10px 15px;
+  border-radius: 20px;
+  background-color: #29c236;
+}
+
+#FalarComAtendente:hover {
+  color: #29c236;
+  background: #fff;
+} /* Colocar um atraso de 1.5s */
+
+/* Style Banner */
+
+#banner {
+  width: 100%;
+  height: 500px;
+  margin-top: 78px;
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: center;
+  background: #141518;
+}
+
+.section-banner img {
+  width: 100%;
+  height: 100%;
+}
+
+#T-banner {
+  width: 100%;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+#T-banner > h1 {
+  color: #29c236;
+  font-size: 3rem;
+  margin-left: 50px;
+}
+
+#T-banner > p {
+  color: #fff;
+  width: 80%;
+  font-size: 2em;
+  margin-left: 37px;
+}
+
+#foto {
+  width: 100%;
+  height: 100%;
+  display: flex;
+  flex-direction: row-reverse;
+}
+
+
+#abrirPerfil {
+  display: none;
+}
+
+/* Style Container de informações da moto LY */
+
+#containerInfoLY {
+  width: 100%;
+  height: 100%;
+  margin: 50px 0px;
+  display: flex;
+  flex-direction: row;
+  justify-content: space-around;
+}
+
+.infoLY {
+  width: 300px;
+  height: 100px;
+  background-color: #81b386;
+  border: 2px solid #166b1d;
+  border-end-start-radius: 20px;
+  border-top-right-radius: 20px;
+  display: flex;
+  align-items: center;
+  justify-content: space-evenly;
+  /* text-align: center; */
+  text-transform: uppercase;
+  flex-shrink: 0;
+}
+
+.infoLY h3 {
+  font-size: 1em;
+}
+
+.infoLY i {
+  font-size: 2em;
+}
+
+#img {
+  height: 500px;
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+#img div {
+  background-color: antiquewhite;
+  width: 90%;
+  height: 80%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* Style Informações Moto LY */
+
+#container {
+  width: 100%;
+  height: 600px;
+  /* background-color: aqua; */
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  align-items: center;
+}
+
+.info {
+  width: 50%;
+  height: 451px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.info ul li {
+  width: 100%;
+  display: flex; 
+  flex-direction: row;
+  /* background: green; */
+  align-items: center;
+  padding: 5px;
+  margin: 0px 5px;
+  text-transform: uppercase;
+  /* justify-content: space-between; */
+}
+
+.info h3 {
+  font-size: 2em;
+  margin: 20px 0px;
+}
+
+.info i {
+  font-size: 1.7em;
+  margin-right: 10px;
+  /* padding: 5px; */
+}
+
+#img {
+  width: 50%;
+  height: 500px;
+  padding: 20px;
+}
+
+#img img {
+  width: 95%;
+  height: 100%;
+  transform: scaleX(-1);
+  background-color: #141518;
+
+}
+
+/* Style Call To Action */
+
+#cta {
+  height: 180px;
+  background: #000;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-bottom: 50px;
+}
+
+#cta a {
+  padding: 12px;
+  color: #fff;
+  background: linear-gradient(to right , #000, #29c236);
+  border: 1px solid #fff;
+  width: 400px;
+  border-radius: 10px;
+  font-size: 1.5em;
+  text-align: center;
+}
+
+@media (max-width: 850px) {
+
+  #abrirPerfil {
+    display: flex;
+  }
+
+  .menu {
+    width: 90%;
+    height: 1000%;
+    display: none;
+    position: absolute;
+    top: 0;
+    right: 0;
+    margin-top: 75px;
+    padding: 10px 10px;
+    cursor:pointer;
+    color: black;
+    background-color: #fcfcfc;
+    border-radius: 5px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    z-index: 10;
+  }
+
+  .menu li {
+    padding: 10px 20px;
+    text-align: left;
+  }
+
+  .menu li a {
+    display: block;
+    color: #000;
+  }
+
+  .menu li:hover {
+    background-color: #e0e5e7;
+  }
+
+  .perfil:active .menu {
+    display: block;
+  }
+
+  #FalarComAtendente {
+    background: none;
+    color: #000;
+    padding: 0;
+  }
+
+  #T-banner {
+    width: 95%;
+  }
+
+  #T-banner h1 {
+    font-size: 2em;
+    width: 100%;
+    margin-left: 80px;
+  }
+
+  #T-banner p {
+    font-size: 1.3em;
+    margin-left: 20px;
+  }
+  
+  .section-banner img {
+    width: 95%;
+    height: 80%;
+  }
+
+  #foto {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
+
+  /* Style informações da moto */
+
+  #container {
+    flex-direction: column;
+    height: 100%;
+    margin: 20px 0px;
+  }
+
+  #container #img{
+    width: 90%;
+  }
+
+  #container .info {
+    width: 100%;
+    height: 100%;
+    margin-top: 20px;
+    /* background: red */
+  }
+  #container .info h3 {
+    font-size: 1.5em;
+    text-align: start;
+  }
+  
+}
+
+@media (min-width: 851px) and (max-width: 1024px) {
+  
+  /* Style carrousel de informações */
+  
+  #containerInfoLY {
+    overflow-x: auto; /* habilita scroll horizontal */
+    scroll-snap-type: x mandatory; /* efeito de carrossel */
+    -webkit-overflow-scrolling: touch;
+    justify-content: flex-start; /* alinhar cards no início */
+    /* padding: 10px; */
+    gap: 20px;
+  }
+
+  .infoLY {
+    scroll-snap-align: center; /* trava cada card no centro ao parar o scroll */
+  }
+}
